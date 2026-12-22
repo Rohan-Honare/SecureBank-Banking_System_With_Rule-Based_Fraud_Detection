@@ -1,4 +1,4 @@
-# SecureBank
+# SecureBank - Banking System With Rule-Based Fraud Detection
 
 Banking management and intelligent rule-based fraud detection system.
 Java 21, Spring Boot 3.5, Spring Security, JPA, MySQL 8, React 18, Vite, Tailwind.
